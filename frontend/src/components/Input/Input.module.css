@@ -1,0 +1,19 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #333;
+
+  background: #111;
+  color: white;
+}
